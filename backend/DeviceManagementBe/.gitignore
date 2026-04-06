@@ -1,0 +1,16 @@
+# .NET (Build) generated folders
+[Bb]in/
+[Oo]bj/
+
+# IDE JetBrains Rider settings
+.idea/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docuser
+
+# log files
+*.log
