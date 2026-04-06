@@ -20,10 +20,7 @@ Type the following commands:
 ## Backend app requirements
 App created with JetBrains Rider: ASP .NET, .NET version 8      
 Installed packages:      
-* MongoDB.Driver v3.7.1
+* MongoDB.Driver v3.7.1     
 
-## Using user-secret manager 
-Inside the `backend/DeviceManagementBe/DeviceManagementBe` project directory run:   
-`dotnet user-secrets init`      
-Add the connection string for MongoDB:      
-`dotnet user-secrets set "MongoDB_URI" "the_URI_value"`     
+
+ 
